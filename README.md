@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+## Badges
+[![SadServers Level](https://img.shields.io/badge/SadServers-Advanced-7B1FA2?style=for-the-badge&labelColor=FFC400&logo=terraform&logoColor=1A237E&logoSize=auto)](https://sadservers.com)
 <!--
 **ffapitalle/ffapitalle** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
